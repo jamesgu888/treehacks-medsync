@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(curl:*)",
+      "WebSearch",
+      "WebFetch(domain:lhncbc.nlm.nih.gov)",
+      "Bash(python3:*)",
+      "Bash(npx next build:*)",
+      "Bash(git stash:*)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebFetch(domain:www.hl7.org)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:mitre.github.io)",
+      "WebFetch(domain:www.nrces.in)",
+      "WebFetch(domain:support.apple.com)",
+      "WebFetch(domain:api.fda.gov)",
+      "WebFetch(domain:www.ncbi.nlm.nih.gov)",
+      "Bash(gh auth status:*)",
+      "Bash(git rm:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "id": "pt-001",
+    "name": "Robert Johnson",
+    "dateOfBirth": "1952-03-15",
+    "gender": "male",
+    "mrn": "MRN-2024-78432",
+    "allergies": [
+      { "id": "a1", "substance": "Penicillin", "reaction": "Anaphylaxis", "severity": "severe", "criticality": "high" }
+    ],
+    "conditions": [
+      { "id": "c1", "code": "I48", "display": "Atrial Fibrillation", "clinicalStatus": "active" }
+    ]
+  },
+  "dischargeSummary": "Patient admitted for heart failure.",
+  "dischargeMedications": [
+    { "id": "m1", "name": "Warfarin", "dosage": "5mg", "frequency": "once daily", "route": "oral", "startDate": "2026-02-10", "status": "active", "source": "discharge" },
+    { "id": "m2", "name": "Aspirin", "dosage": "81mg", "frequency": "once daily", "route": "oral", "startDate": "2026-02-10", "status": "active", "source": "discharge" },
+    { "id": "m3", "name": "Sertraline", "dosage": "50mg", "frequency": "once daily", "route": "oral", "startDate": "2026-02-10", "status": "active", "source": "discharge" },
+    { "id": "m4", "name": "Tramadol", "dosage": "50mg", "frequency": "as needed", "route": "oral", "startDate": "2026-02-10", "status": "active", "source": "discharge" }
+  ],
+  "previousMedications": [
+    { "id": "pm1", "name": "Sertraline", "dosage": "50mg", "frequency": "once daily", "route": "oral", "startDate": "2025-06-01", "status": "active", "source": "outpatient" }
+  ],
+  "labResults": [],
+  "dischargingHospital": "Stanford Health Care",
+  "dischargeDate": "2026-02-12",
+  "diagnoses": ["Heart failure"]
+}
